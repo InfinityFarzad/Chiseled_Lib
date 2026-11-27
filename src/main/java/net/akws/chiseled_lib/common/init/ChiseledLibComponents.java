@@ -1,4 +1,4 @@
-package net.akws.chiseled_lib.common.registries;
+package net.akws.chiseled_lib.common.init;
 
 import com.mojang.serialization.Codec;
 import net.akws.chiseled_lib.common.ChiseledLib;

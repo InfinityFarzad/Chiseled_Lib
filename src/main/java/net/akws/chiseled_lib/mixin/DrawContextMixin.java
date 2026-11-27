@@ -2,7 +2,7 @@ package net.akws.chiseled_lib.mixin;
 
 import net.akws.chiseled_lib.common.interfaces.mixin_interface.HighlightMixinInterface;
 import net.akws.chiseled_lib.common.item.component.ItemHighlightComponent;
-import net.akws.chiseled_lib.common.registries.ChiseledLibComponents;
+import net.akws.chiseled_lib.common.init.ChiseledLibComponents;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.util.ARGB;

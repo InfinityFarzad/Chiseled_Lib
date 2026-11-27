@@ -1,7 +1,7 @@
 package net.akws.chiseled_lib.mixin.client.glow;
 
 import net.akws.chiseled_lib.common.interfaces.mixin_interface.ItemStackRenderStateInterface;
-import net.akws.chiseled_lib.common.registries.ChiseledLibComponents;
+import net.akws.chiseled_lib.common.init.ChiseledLibComponents;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.renderer.item.CuboidItemModelWrapper;
 import net.minecraft.client.renderer.item.ItemModelResolver;
