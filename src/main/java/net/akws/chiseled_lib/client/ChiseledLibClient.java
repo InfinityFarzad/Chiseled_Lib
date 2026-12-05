@@ -28,6 +28,7 @@ import static net.akws.chiseled_lib.common.ChiseledLib.id;
 
 public class ChiseledLibClient implements ClientModInitializer {
 
+
     @Override
     public void onInitializeClient() {
         ClientTickEvents.END_CLIENT_TICK.register(client -> Flashes.instance().tick());

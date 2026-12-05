@@ -12,7 +12,6 @@ import net.akws.chiseled_lib.common.payload.ScreenshakePayload;
 import net.akws.chiseled_lib.common.init.ChiseledLibComponents;
 import net.akws.chiseled_lib.common.system.timer.Timer;
 import net.akws.chiseled_lib.common.system.timer.TimerTimeoutEvent;
-import net.akws.chiseled_lib.common.util.ExplosionUtil;
 import net.akws.chiseled_lib.common.util.TimerUtil;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.attachment.v1.AttachmentRegistry;
@@ -85,7 +84,6 @@ public class ChiseledLib implements ModInitializer {
             if (Objects.equals(identifier, id("wa"))){
                 ScreenShakeHelper.createGlobalScreenshake(player.level(),20*2,1.5f);
                 Flashes.instance().addFlash(new ColourFlash(5,0x55FFFFFF));
-                ExplosionUtil.createSphericalExplosion(player.level(), player.blockPosition(), 15, false);
             }
             if (Objects.equals(identifier, id("da"))){
                 ScreenShakeHelper.createGlobalScreenshake(player.level(),20*2,5.5f);
