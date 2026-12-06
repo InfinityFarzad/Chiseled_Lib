@@ -3,6 +3,7 @@ package net.akws.chiseled_lib.common.interfaces.item;
 import net.akws.chiseled_lib.common.item.component.ItemHighlightComponent;
 import net.minecraft.core.particles.ParticleOptions;
 import net.minecraft.sounds.SoundEvent;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
@@ -15,39 +16,39 @@ public interface CustomEffectsItem {
 
     default void useCustomParticleLogic(ParticleType particleType, ItemStack stack, Player player, Level level) {}
 
-    default net.minecraft.sounds.SoundEvent critSound(ItemStack stack) {
+    default net.minecraft.sounds.SoundEvent critSound(Player attacker, ItemStack stack) {
         return null;
     }
 
-    default SoundEvent sweepSound(ItemStack stack) {
+    default SoundEvent sweepSound(Player attacker, ItemStack stack) {
         return null;
     }
 
-    default SoundEvent knockbackSound(ItemStack stack) {
+    default SoundEvent knockbackSound(Player attacker, ItemStack stack) {
         return null;
     }
 
-    default SoundEvent strongSound(ItemStack stack) {
+    default SoundEvent strongSound(Player attacker, ItemStack stack) {
         return null;
     }
 
-    default SoundEvent weakSound(ItemStack stack) {
+    default SoundEvent weakSound(Player attacker, ItemStack stack) {
         return null;
     }
 
-    default ParticleOptions critParticles(ItemStack stack) {
+    default ParticleOptions critParticles(Player attacker, ItemStack stack) {
         return null;
     }
 
-    default ParticleOptions enchantedCritParticles(ItemStack stack) {
+    default ParticleOptions enchantedCritParticles(Player attacker, ItemStack stack) {
         return null;
     }
 
-    default ParticleOptions sweepParticles(ItemStack stack) {
+    default ParticleOptions sweepParticles(Player attacker, ItemStack stack) {
         return null;
     }
 
-    default boolean swingHand(ItemStack stack) {return true;}
+    default boolean swingHand(LivingEntity attacker, ItemStack stack) {return true;}
 
     enum ParticleType {
         CRIT,

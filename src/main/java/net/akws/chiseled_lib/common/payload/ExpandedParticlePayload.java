@@ -32,7 +32,7 @@ public record ExpandedParticlePayload(ParticleOptions parameters, boolean force,
         @Override
         public void receive(ExpandedParticlePayload par, ClientPlayNetworking.Context context) {
             Level level = context.player().level();
-            if (level != null && level.isClientSide()) {
+            if (level.isClientSide()) {
                 level.addParticle(par.parameters(),par.pos().x,par.pos().y,par.pos().z,par.vel().x,par.vel().y,par.vel().z);
             }
 

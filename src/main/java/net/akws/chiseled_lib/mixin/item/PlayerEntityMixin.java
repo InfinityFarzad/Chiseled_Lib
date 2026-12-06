@@ -77,8 +77,8 @@ public abstract class PlayerEntityMixin {
             if (effectsItem.hasCustomParticleLogic(CustomEffectsItem.ParticleType.SWEEP, stack, player, player.level())) {
                 effectsItem.useCustomParticleLogic(CustomEffectsItem.ParticleType.SWEEP, stack, player, player.level());
                 return 0;
-            } else if (effectsItem.sweepParticles(stack) != null) {
-                particle = effectsItem.sweepParticles(stack);
+            } else if (effectsItem.sweepParticles(player, stack) != null) {
+                particle = effectsItem.sweepParticles(player, stack);
             }
         }
 
@@ -91,8 +91,8 @@ public abstract class PlayerEntityMixin {
         ItemStack stack = player.getItemInHand(InteractionHand.MAIN_HAND);
 
         if (stack.getItem() instanceof CustomEffectsItem effectsItem) {
-            if (effectsItem.sweepSound(stack) != null) {
-                return effectsItem.sweepSound(stack);
+            if (effectsItem.sweepSound(player, stack) != null) {
+                return effectsItem.sweepSound(player, stack);
             }
         }
         return sound;
@@ -104,8 +104,8 @@ public abstract class PlayerEntityMixin {
         ItemStack stack = player.getItemInHand(InteractionHand.MAIN_HAND);
 
         if (stack.getItem() instanceof CustomEffectsItem effectsItem) {
-            if (effectsItem.knockbackSound(stack) != null) {
-                return effectsItem.knockbackSound(stack);
+            if (effectsItem.knockbackSound(player, stack) != null) {
+                return effectsItem.knockbackSound(player, stack);
             }
         }
         return sound;
@@ -117,8 +117,8 @@ public abstract class PlayerEntityMixin {
         ItemStack stack = player.getItemInHand(InteractionHand.MAIN_HAND);
 
         if (stack.getItem() instanceof CustomEffectsItem effectsItem) {
-            if (effectsItem.critSound(stack) != null) {
-                return effectsItem.critSound(stack);
+            if (effectsItem.critSound(player, stack) != null) {
+                return effectsItem.critSound(player, stack);
             }
         }
         return sound;
@@ -130,12 +130,12 @@ public abstract class PlayerEntityMixin {
 
         if (stack.getItem() instanceof CustomEffectsItem effectsItem) {
             if (fullStrengthAttack) {
-                if (effectsItem.strongSound(stack) != null) {
-                    original.call(player, effectsItem.strongSound(stack));
+                if (effectsItem.strongSound(player, stack) != null) {
+                    original.call(player, effectsItem.strongSound(player, stack));
                     return;
                 }
-            } else if (effectsItem.weakSound(stack) != null) {
-                original.call(player, effectsItem.weakSound(stack));
+            } else if (effectsItem.weakSound(player, stack) != null) {
+                original.call(player, effectsItem.weakSound(player, stack));
                 return;
             }
         }
