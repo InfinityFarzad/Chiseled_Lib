@@ -4,11 +4,11 @@ import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 
-public class ColourFlash extends Flash {
-    protected int colour;
-    public ColourFlash(int duration, int colour) {
+public class ColorFlash extends Flash {
+    protected int color;
+    public ColorFlash(int duration, int color) {
         super(duration);
-        this.colour = colour;
+        this.color = color;
         this.duration =duration;
         this.removed = false;
     }
@@ -22,6 +22,6 @@ public class ColourFlash extends Flash {
         Minecraft client = Minecraft.getInstance();
         int maxX = client.getWindow().getScreenWidth();
         int maxY = client.getWindow().getScreenHeight();
-        context.fill(0, 0, maxX, maxY, colour);
+        context.fill(0, 0, maxX, maxY, color);
     }
 }

@@ -18,7 +18,7 @@ public interface ChiseledLibComponents {
     DataComponentType<Boolean> EMISSIVE_COMPONENT = Registry.register(
             BuiltInRegistries.DATA_COMPONENT_TYPE,
             ChiseledLib.id("emissive_component"),
-            DataComponentType.<Boolean>builder().persistent(Codec.BOOL).networkSynchronized(ByteBufCodecs.BOOL).build()
+            DataComponentType.<Boolean>builder().persistent(Codec.BOOL).ignoreSwapAnimation().networkSynchronized(ByteBufCodecs.BOOL).build()
     );
 
     static void init() {}

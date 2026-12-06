@@ -1,7 +1,7 @@
 package net.akws.chiseled_lib.common;
 
 import com.mojang.serialization.Codec;
-import net.akws.chiseled_lib.client.camera.screenflash.ColourFlash;
+import net.akws.chiseled_lib.client.camera.screenflash.ColorFlash;
 import net.akws.chiseled_lib.client.camera.screenflash.Flashes;
 import net.akws.chiseled_lib.client.camera.screenshake.ScreenShakeHelper;
 import net.akws.chiseled_lib.common.interfaces.mixin_interface.TimerInterface;
@@ -83,7 +83,7 @@ public class ChiseledLib implements ModInitializer {
         TimerTimeoutEvent.EVENT.register((player, identifier) -> {
             if (Objects.equals(identifier, id("wa"))){
                 ScreenShakeHelper.createGlobalScreenshake(player.level(),20*2,1.5f);
-                Flashes.instance().addFlash(new ColourFlash(5,0x55FFFFFF));
+                Flashes.instance().addFlash(new ColorFlash(5,0x55FFFFFF));
             }
             if (Objects.equals(identifier, id("da"))){
                 ScreenShakeHelper.createGlobalScreenshake(player.level(),20*2,5.5f);

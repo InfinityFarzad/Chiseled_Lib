@@ -40,7 +40,7 @@ public class Screenshakes implements Iterable<Screenshake> {
         this.screenshakes.removeAll(removed);
     }
 
-    public void applyScreenshake(Entity camEntity, float yaw, float pitch, ScreenshakeConsumer consumer) {
+    public void applyScreenshake(Entity camEntity, ScreenshakeConsumer consumer) {
         float heave = 0F;
         float sway = 0F;
 

@@ -5,7 +5,7 @@ import net.minecraft.util.RandomSource;
 import net.minecraft.world.phys.Vec3;
 
 public class Screenshake {
-    private RandomSource random = RandomSource.create();
+    private final RandomSource random = RandomSource.create();
 
     public int fullDuration;
     public int duration;

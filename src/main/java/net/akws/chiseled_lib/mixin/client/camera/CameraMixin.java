@@ -21,14 +21,11 @@ public abstract class CameraMixin {
     private @Nullable Entity entity;
 
     @Inject(method = "update", at = @At("RETURN"))
-    private void chiseled$screenshake(DeltaTracker deltaTracker, CallbackInfo ci) {
+    private void chiseled_lib$screenshake(DeltaTracker deltaTracker, CallbackInfo ci) {
 
         if (this.entity != null) {
             float tickProgress = deltaTracker.getGameTimeDeltaPartialTick(false);
-            float yaw = this.entity.getYRot(tickProgress);
-            float pitch = entity.getXRot(tickProgress);
-
-            Screenshakes.get().applyScreenshake(entity, yaw, pitch, this::move);
+            Screenshakes.get().applyScreenshake(entity, this::move);
         }
     }
 

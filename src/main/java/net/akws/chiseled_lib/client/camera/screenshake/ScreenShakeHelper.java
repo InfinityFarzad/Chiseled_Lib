@@ -1,7 +1,6 @@
 package net.akws.chiseled_lib.client.camera.screenshake;
 
 import net.akws.chiseled_lib.common.payload.ScreenshakePayload;
-import net.minecraft.client.Minecraft;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.Vec3;

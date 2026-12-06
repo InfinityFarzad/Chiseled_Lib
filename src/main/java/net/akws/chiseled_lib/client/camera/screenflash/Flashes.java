@@ -31,8 +31,6 @@ public class Flashes {
     }
 
     public void render(GuiGraphicsExtractor context, DeltaTracker delta) {
-        for (Flash flash : flashList) {
-            flash.render(context,delta);
-        }
+        flashList.forEach((flash) -> flash.render(context, delta));
     }
 }

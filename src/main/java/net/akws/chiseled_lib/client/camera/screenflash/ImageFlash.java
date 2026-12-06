@@ -9,6 +9,7 @@ import net.minecraft.resources.Identifier;
 public class ImageFlash extends Flash {
 
     protected Identifier sprite;
+
     public ImageFlash(int duration, Identifier sprite) {
         super(duration);
         this.sprite = sprite;
@@ -19,7 +20,6 @@ public class ImageFlash extends Flash {
     @Override
     public void remove() {
         super.remove();
-        System.out.println("fuck");
     }
 
     public void render(GuiGraphicsExtractor context, DeltaTracker tickCounter) {
