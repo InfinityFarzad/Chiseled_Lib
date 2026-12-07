@@ -13,7 +13,7 @@ public class LivingEntityMixin {
     @WrapOperation(method = "swing(Lnet/minecraft/world/InteractionHand;)V", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/LivingEntity;swing(Lnet/minecraft/world/InteractionHand;Z)V"))
     private void chiseledLib$cancelHandSwing(LivingEntity instance, InteractionHand hand, boolean sendToSwingingEntity, Operation<Void> original) {
         if (instance.getItemInHand(hand).getItem() instanceof CustomEffectsItem effectsItem) {
-            if (effectsItem.swingHand(instance.getItemInHand(hand))) {
+            if (effectsItem.swingHand(instance, instance.getItemInHand(hand))) {
                 original.call(instance,hand, sendToSwingingEntity);
             }
         }

@@ -32,8 +32,8 @@ public abstract class ServerPlayerEntityMixin {
                 if (effectsItem.hasCustomParticleLogic(CustomEffectsItem.ParticleType.CRIT, stack, player, level())) {
                     effectsItem.useCustomParticleLogic(CustomEffectsItem.ParticleType.CRIT, stack, player, level());
                     return;
-                } else if (effectsItem.critParticles(stack) != null) {
-                    ServerPlayNetworking.send(player, new EmitterParticlePayload(target.getId(), effectsItem.critParticles(stack)));
+                } else if (effectsItem.critParticles(player, stack) != null) {
+                    ServerPlayNetworking.send(player, new EmitterParticlePayload(target.getId(), effectsItem.critParticles(player, stack)));
                     return;
                 }
             }
@@ -51,8 +51,8 @@ public abstract class ServerPlayerEntityMixin {
                 if (effectsItem.hasCustomParticleLogic(CustomEffectsItem.ParticleType.ENCHANTED_CRIT, stack, player, level())) {
                     effectsItem.useCustomParticleLogic(CustomEffectsItem.ParticleType.ENCHANTED_CRIT, stack, player, level());
                     return;
-                } else if (effectsItem.enchantedCritParticles(stack) != null) {
-                    ServerPlayNetworking.send(player, new EmitterParticlePayload(target.getId(), effectsItem.enchantedCritParticles(stack)));
+                } else if (effectsItem.enchantedCritParticles(player, stack) != null) {
+                    ServerPlayNetworking.send(player, new EmitterParticlePayload(target.getId(), effectsItem.enchantedCritParticles(player, stack)));
                     return;
                 }
             }
