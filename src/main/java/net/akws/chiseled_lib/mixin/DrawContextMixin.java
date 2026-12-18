@@ -16,8 +16,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public class DrawContextMixin implements HighlightMixinInterface {
 
     @Inject(method = "itemDecorations(Lnet/minecraft/client/gui/Font;Lnet/minecraft/world/item/ItemStack;IILjava/lang/String;)V", at = @At(value = "INVOKE", target = "Lorg/joml/Matrix3x2fStack;pushMatrix()Lorg/joml/Matrix3x2fStack;", shift = At.Shift.AFTER))
-    private void chiseledLib$drawStackGlint(Font font, ItemStack stack, int x, int y, String stackCountText, CallbackInfo ci) {
-        chiseledLib$drawItemGlint(stack, x, y);
+    private void chiseledLib$drawStackGlint(Font font, ItemStack itemStack, int x, int y, String countText, CallbackInfo ci) {
+        chiseledLib$drawItemGlint(itemStack, x, y);
     }
 
     @Override

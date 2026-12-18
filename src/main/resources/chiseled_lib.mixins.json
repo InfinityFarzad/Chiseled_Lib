@@ -5,8 +5,7 @@
 	"mixins": [
 		"RiptideStackAccesor",
 		"block.FlintAndStealMixin",
-      "block.ExtinguishMixin",
-		"item.LivingEntityMixin",
+        "block.ExtinguishMixin",
 		"item.PlayerEntityMixin",
 		"item.ServerPlayerEntityMixin",
 		"timer.PlayerTimerMixin"

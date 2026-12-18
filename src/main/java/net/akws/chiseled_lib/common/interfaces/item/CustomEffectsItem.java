@@ -1,6 +1,5 @@
 package net.akws.chiseled_lib.common.interfaces.item;
 
-import net.akws.chiseled_lib.common.item.component.ItemHighlightComponent;
 import net.minecraft.core.particles.ParticleOptions;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.world.entity.LivingEntity;
@@ -8,6 +7,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 
+@SuppressWarnings("unused")
 public interface CustomEffectsItem {
 
     default boolean hasCustomParticleLogic(ParticleType particleType, ItemStack stack, Player player, Level level) {
