@@ -21,7 +21,6 @@
 		"client.camera.CameraMixin",
 		"client.flash.GuiFlashMixin",
 		"client.glow.ItemModelBrightnessModificationMixin",
-		"client.glow.ModifyItemRenderStateLightCordMixin",
-		"client.shader.PostEffectsAccessMixin"
+		"client.glow.ModifyItemRenderStateLightCordMixin"
 	]
 }
